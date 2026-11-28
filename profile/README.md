@@ -23,12 +23,13 @@ The goal of these repos is to:
  - Make it possible to instantiate (manually) and use all parts of the ECP5 DSP tiles mentioned above
    - Currently no interest in automatic inference in yosys, as I'd rather place these myself.
  - Create an accurate simulation model of all of the above blocks, verify the sim model matches hardware on every ECP5 size (-25, -45, -85), with random fuzzing across all configuration flags.
+   - More specifically, the goal is to create an easier-to-understand Amaranth model of the DSP blocks
 
 # Status
 
 The new cells above are verified working on -25, -45 and -85 parts in every location in the FPGA. This was checked with a massive suite of /extra/ fuzzing scripts (not the prjtrellis fuzzing scripts), which randomly generate dsp designs alongside a model of the design, and verified the model matched the hardware as probed by an ILA. Mostly this was different FIR/FFT architectures fuzzed across all possible configuration flags of the DSP tile. These hardware fuzzing scripts are NOT included here, as they are an absolute mess, and are quite board-specific.
 
-NOTE: These repositories currently do NOT include simulation models. If you need them, suggest using the ones included with Diamond.
+TODO: add the amaranth wrapper / sim model repo
 
 # Installing / Using
 
