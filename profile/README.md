@@ -31,3 +31,7 @@ TODO
 # Installing / Using
 
 TODO
+
+# LLM Disclosure / Upstreaming / Support
+
+Some of the changes in these repositories are LLM-assisted. As I know how frustrating it can be to receive AI PRs, and considering YosysHQ's AI Policy, I have no intention of trying to upstream this, instead intending this project exist as a friendly fork.
