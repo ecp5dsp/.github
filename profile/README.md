@@ -30,7 +30,7 @@ TODO
 
 # Installing / Using
 
-TODO
+See https://github.com/ecp5dsp/ecp5dsp-build
 
 # LLM Disclosure / Upstreaming / Support
 
