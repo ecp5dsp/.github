@@ -26,7 +26,9 @@ The goal of these repos is to:
 
 # Status
 
-TODO
+The new cells above are verified working on -25, -45 and -85 parts in every location in the FPGA. This was checked with a massive suite of /extra/ fuzzing scripts (not the prjtrellis fuzzing scripts), which randomly generate dsp designs alongside a model of the design, and verified the model matched the hardware as probed by an ILA. Mostly this was different FIR/FFT architectures fuzzed across all possible configuration flags of the DSP tile. These hardware fuzzing scripts are NOT included here, as they are an absolute mess, and are quite board-specific.
+
+NOTE: These repositories currently do NOT include simulation models. If you need them, suggest using the ones included with Diamond.
 
 # Installing / Using
 
